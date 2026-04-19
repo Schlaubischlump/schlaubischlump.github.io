@@ -4,7 +4,7 @@ excerpt: "MoistureMate is a server (macOS / linux) with client app (iOS / iPadOS
 collection: portfolio
 ---
 
-[![License: GNU Affero General Public license version 3](https://img.shields.io/badge/License-LGPLv3-blue.svg)](https://opensource.org/licenses/lgpl-3.0)
+[![License: GNU Affero General Public license version 3](https://img.shields.io/badge/License-AGPLv3-blue.svg)](https://opensource.org/licenses/agpl-3.0)
 [![License: GNU General Public License version 3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://opensource.org/licenses/gpl-3.0) 
 
 MoistureMate consists of two components. First, a Vapor server written in Swift that provides CRUD operations for temperature and humidity data. It also supports Apple push notifications if a certain threshold value is crossed. Second, a client app for iOS / iPadOS and macOS that retrieves data from the server and displays it inside the app or in widgets.
