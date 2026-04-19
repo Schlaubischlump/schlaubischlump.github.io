@@ -1,29 +1,15 @@
 ---
-title: "shairport-metadatareader-python"
-excerpt: "A shairport-metadata-reader package written in Python, which supports reading the metadata from the pipe file, the UDP-server and the MQTT server if configured."
+title: "MoistureMate"
+excerpt: "MoistureMate is a server (macOS / linux) with client app (iOS / iPadOS / macOS) for storing and viewing humidity and temperature data in your home.<br/><img style='width: 500px;' src='https://raw.githubusercontent.com/Schlaubischlump/MoistureMate-Client/master/Images/Architecture.png'>"
 collection: portfolio
 ---
 
-This python (>= 2.7 or >= 3.4) library includes a package shairportmetadatareader which parses the airplay metadata from the shairport-sync pipe, the specified shairport-sync udp server or the shairport-sync mqtt server. In addition, it includes a remote sub-package to remotely control the Airplay client.
+[![License: GNU Affero General Public license version 3](https://img.shields.io/badge/License-LGPLv3-blue.svg)](https://opensource.org/licenses/lgpl-3.0)
+[![License: GNU General Public License version 3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://opensource.org/licenses/gpl-3.0) 
 
-## Example to read metadata
-```Python
-from time import sleep
-from shairportmetadatareader import AirplayUDPListener #, AirplayPipeListener
+MoistureMate consists of two components. First, a Vapor server written in Swift that provides CRUD operations for temperature and humidity data. It also supports Apple push notifications if a certain threshold value is crossed. Second, a client app for iOS / iPadOS and macOS that retrieves data from the server and displays it inside the app or in widgets.
 
-def on_track_info(lis, info):
-    """
-    Print the current track information.
-    :param lis: listener instance
-    :param info: track information
-    """
-    print(info)
+![](https://raw.githubusercontent.com/Schlaubischlump/MoistureMate-Client/master/Images/Architecture.png) 
 
-listener = AirplayUDPListener() # You can use AirplayPipeListener or AirplayMQTTListener
-listener.bind(track_info=on_track_info) # receive callbacks for metadata changes
-listener.start_listening() # read the data asynchronously from the udp server
-sleep(60) # receive data for 60 seconds
-listener.stop_listening()
-```
-
-For more information check out [the github page](https://github.com/Schlaubischlump/shairport-metadatareader-python).
+For more information on the client check out [this github repository](https://github.com/Schlaubischlump/MoistureMate-Client).
+For more information on the server check out [this github repository](https://github.com/Schlaubischlump/MoistureMate-Server).

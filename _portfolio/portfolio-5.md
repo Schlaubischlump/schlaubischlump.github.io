@@ -1,31 +1,29 @@
 ---
-title: "Cookbook-Client (unmaintained)"
-excerpt: "iOS/macOS/iPadOS application to view your cookbook recipes from nextcloud.<br/><img style='width: 500px;' src='https://raw.githubusercontent.com/Schlaubischlump/Cookbook-Client/master/Screenshots/macOS/1.png'>"
+title: "shairport-metadatareader-python"
+excerpt: "A shairport-metadata-reader package written in Python, which supports reading the metadata from the pipe file, the UDP-server and the MQTT server if configured."
 collection: portfolio
 ---
 
-[![License: GNU General Public License version 3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://opensource.org/licenses/gpl-3.0) 
+This python (>= 2.7 or >= 3.4) library includes a package shairportmetadatareader which parses the airplay metadata from the shairport-sync pipe, the specified shairport-sync udp server or the shairport-sync mqtt server. In addition, it includes a remote sub-package to remotely control the Airplay client.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Schlaubischlump/Cookbook-Client/master/Cookbook/Assets.xcassets/AppIcon.appiconset/Icon_Mac-1024.png" width="128px">
-  <h2 align="center">Cookbook-Client</h2>
-</div>
+## Example to read metadata
+```Python
+from time import sleep
+from shairportmetadatareader import AirplayUDPListener #, AirplayPipeListener
 
-This is a Cookbook client application to manage your recipes stored in your NextCloud (Cookbook v6.0 and up). For the corresponding NextCloud application see: [nextcloud-cookbook](https://github.com/mrzapp/nextcloud-cookbook). This is not a standalone application! Without the NextCloud backend this application is useless.
+def on_track_info(lis, info):
+    """
+    Print the current track information.
+    :param lis: listener instance
+    :param info: track information
+    """
+    print(info)
 
-- [x] View recipes    
-- [x] Share a recipe as pdf  
-- [x] Support dark mode    
-- [x] Support multiple windows    
-- [x] Support autolayout / size classes  
-- [x] Support search function    
-- [x] Allow text selection    
-- [x] Support Add / edit / delete recipe   
-- [x] Cookbook v.0.6 support 
-- [x] Tooltips on macOS  
-- [x] ~~Custom recipe folder (not needed)~~   
+listener = AirplayUDPListener() # You can use AirplayPipeListener or AirplayMQTTListener
+listener.bind(track_info=on_track_info) # receive callbacks for metadata changes
+listener.start_listening() # read the data asynchronously from the udp server
+sleep(60) # receive data for 60 seconds
+listener.stop_listening()
+```
 
-![](https://raw.githubusercontent.com/Schlaubischlump/Cookbook-Client/master/Screenshots/macOS/1.png) 
-
-
-For more information check out [the github repository](https://github.com/Schlaubischlump/Cookbook-Client/).
+For more information check out [the github page](https://github.com/Schlaubischlump/shairport-metadatareader-python).

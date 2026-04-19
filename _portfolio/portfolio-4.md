@@ -1,19 +1,29 @@
 ---
-title: "Mensa"
-excerpt: "watchOS / iOS / iPadOS / macOS app for the food menu of the Johannes-Gutenberg-University (JGU) Mainz.<br/><img style='width: 500px;' src='https://raw.githubusercontent.com/Schlaubischlump/Mensa/master/Screenshots/mac.png'>"
+title: "SuggestionPopup"
+excerpt: "A simple AppKit suggestion / autocompletion popup for macOS.<br/><img style='width: 500px;' src='https://raw.githubusercontent.com/Schlaubischlump/SuggestionPopup/master/screenshot.png'>"
 collection: portfolio
 ---
 
-[![License: GNU General Public License version 3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://opensource.org/licenses/gpl-3.0) 
+[![License: GNU Affero General Public license version 3](https://img.shields.io/badge/License-LGPLv3-blue.svg)](https://opensource.org/licenses/lgpl-3.0)
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Schlaubischlump/Mensa/master/Mensa/Assets.xcassets/AppIcon.appiconset/icon-1027.png" width="128px">
-  <h2 align="center">Mensa</h2>
-</div>
+This is a suggestion popup implementation similar to the one used by the Maps.app on macOS 10.15. It is provided under the GNU Lesser General Public License v3.0. I only tested it on macOS 10.15, 11.0. MacOS 10.13-10.14 could work. I will test this in the future and make it compatible, if required. This software is still in beta.
 
-This application is only useful if you study or work at the Johannes Gutenberg university of Mainz (JGU). This application shows you the menu for every canteen on the campus. The app is compatible with iPhone, iPad, watchOS and mac. It includes a widget in different sizes to show you the menu for a specific canteen, counter and even allows you to filter out all none vegan options.
+![](https://raw.githubusercontent.com/Schlaubischlump/SuggestionPopup/master/screenshot.png) 
 
-![](https://raw.githubusercontent.com/Schlaubischlump/Mensa/master/Screenshots/mac.png) 
+A Simple location search can be implemented using the following code:
+
+``` Swift
+// Keep a reference to the search completer in memory.
+var searchCompleter: LocationSearchCompleter!
+...
+// Somewhere in your constructor create a LocationSearchCompleter with 
+// your textField. You can still use the textField delegate !
+self.searchCompleter = LocationSearchCompleter(searchField: searchField)
+self.searchCompleter.onShow = { ... }
+self.searchCompleter.onHide = { ... }
+self.searchCompleter.onHighlight = { ... }
+self.searchCompleter.onSelect = { ... }
+```
 
 
-For more information check out [the github repository](https://github.com/Schlaubischlump/Mensa/).
+For more information check out [the github repository](https://github.com/Schlaubischlump/SuggestionPopup).

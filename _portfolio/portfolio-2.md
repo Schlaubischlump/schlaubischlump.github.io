@@ -1,29 +1,24 @@
 ---
-title: "SuggestionPopup"
-excerpt: "A simple AppKit suggestion / autocompletion popup for macOS.<br/><img style='width: 500px;' src='https://raw.githubusercontent.com/Schlaubischlump/SuggestionPopup/master/screenshot.png'>"
+title: "Valetudo-iOS"
+excerpt: "A Valetudo client for iOS, unapologetically written in UIKit without SwiftUI..<br/><img style='width: 500px;' src='https://raw.githubusercontent.com/Schlaubischlump/Valetudo-iOS/master/Screenshots/Home.png'>"
 collection: portfolio
 ---
 
-[![License: GNU Affero General Public license version 3](https://img.shields.io/badge/License-LGPLv3-blue.svg)](https://opensource.org/licenses/lgpl-3.0)
+[![License: GNU General Public License version 3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://opensource.org/licenses/gpl-3.0) 
 
-This is a suggestion popup implementation similar to the one used by the Maps.app on macOS 10.15. It is provided under the GNU Lesser General Public License v3.0. I only tested it on macOS 10.15, 11.0. MacOS 10.13-10.14 could work. I will test this in the future and make it compatible, if required. This software is still in beta.
+This project implements a native iOS client for Valetudo.
+It is currently a work in progress (for example, the robot URL is still hardcoded), but many features are already supported, including:
 
-![](https://raw.githubusercontent.com/Schlaubischlump/SuggestionPopup/master/screenshot.png) 
+- Map with rooms (Floor material, carpets...)
+- Cleaning controls (Fan Speed, Water Control, Iterations...)
+- Timer configuration
+- View Logs
+- Manual control (remote driving)
+- Software updates
+- System information
 
-A Simple location search can be implemented using the following code:
+The long-term goal is to support all features available in the official Valetudo web interface and also support iPadOS, macOS and maybe watchOS.
 
-``` Swift
-// Keep a reference to the search completer in memory.
-var searchCompleter: LocationSearchCompleter!
-...
-// Somewhere in your constructor create a LocationSearchCompleter with 
-// your textField. You can still use the textField delegate !
-self.searchCompleter = LocationSearchCompleter(searchField: searchField)
-self.searchCompleter.onShow = { ... }
-self.searchCompleter.onHide = { ... }
-self.searchCompleter.onHighlight = { ... }
-self.searchCompleter.onSelect = { ... }
-```
+![](https://raw.githubusercontent.com/Schlaubischlump/Valetudo-iOS/master/Screenshots/Home.png) 
 
-
-For more information check out [the github repository](https://github.com/Schlaubischlump/SuggestionPopup).
+For more information check out [the github repository](https://github.com/Schlaubischlump/Valetudo-iOS).
