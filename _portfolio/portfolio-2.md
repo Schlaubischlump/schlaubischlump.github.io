@@ -19,7 +19,7 @@ It is currently a work in progress (for example, the robot URL is still hardcode
 
 The long-term goal is to support all features available in the official Valetudo web interface and also support iPadOS, macOS and maybe watchOS.
 
-| | | |
+| Sidebar | Home | Control |
 |---|---|---|
 | ![](https://raw.githubusercontent.com/Schlaubischlump/Valetudo-iOS/master/Screenshots/Sidebar.png) | ![](https://raw.githubusercontent.com/Schlaubischlump/Valetudo-iOS/master/Screenshots/Home.png) | ![](https://raw.githubusercontent.com/Schlaubischlump/Valetudo-iOS/master/Screenshots/Control.png) |
 
