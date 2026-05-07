@@ -17,6 +17,7 @@ main:
     
   - title: "CV"
     url: /cv/
+    published: false
     
 #  - title: "Guide"
 #    url: /markdown/
