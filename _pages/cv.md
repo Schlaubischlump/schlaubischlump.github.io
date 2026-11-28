@@ -14,7 +14,7 @@ Education
 * 2014 - Abitur, Max-Planck-Gymnasium, Trier
 * 2018 - B.Sc. Computer Science, Johannes Gutenberg-University, Mainz (**Thesis**: PyAug – 2D & 3D Image Augmentation for Deep Learning)
 * 2021 - M.Sc Computer Science with focus Mathematics, Johannes Gutenberg-University, Mainz (**Thesis**: JMPP / RETP - Privilege Escalation from User Space by Extending the X86 ISA)
-* 2022 - PhD candidate at the Programming Languages work group at the JGU
+* 2022 - PhD at the Programming Languages working group at the JGU
 
 
 Work experience
@@ -28,10 +28,12 @@ Work experience
   * Duties included: Web-Development, Integrating the ePA
   * Supervisor: Dr. Torsten Panholzer
 
-* 2022-Today: Computer Scientist (programming languages)
+* 2022-2026: Computer Scientist (programming languages)
   * Johannes Gutenberg-University Mainz
   * Duties included: Research, Teaching
   * Supervisor: Prof. Dr. Sebastian Erdweg
+ 
+* 2026-today: Java Backend Developer at infraView GmbH
   
 Skills
 ======
