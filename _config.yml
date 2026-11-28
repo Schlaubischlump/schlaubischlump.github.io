@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "David Klopp"
   avatar           : "profile.png"
-  bio              : "Computer Scientist at the Johannes Gutenberg University (JGU)"
+  bio              : "Java Backend Developer"
   location         : "Mainz - Germany"
-  employer         : "JGU"
+  employer         : "infraView GmbH"
   pubmed           : 
   googlescholar    : 
   email            :
@@ -103,7 +103,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : 
+  orcid            : https://orcid.org/0009-0006-9848-2029
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
